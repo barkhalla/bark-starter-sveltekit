@@ -1,0 +1,27 @@
+{
+	"name": "bark-starter-sveltekit",
+	"private": true,
+	"type": "module",
+	"imports": {
+		"#lib/*": "./src/lib/*"
+	},
+	"scripts": {
+		"build": "vite build && bark build --base /admin --out dist/admin --static dist --content content",
+		"dev": "vite dev",
+		"cms": "bark dev --content content --port 5175",
+		"check": "bark check --content content"
+	},
+	"engines": {
+		"node": ">=22"
+	},
+	"devDependencies": {
+		"@sveltejs/adapter-static": "^4.0.1",
+		"@sveltejs/kit": "^3.5.3",
+		"@sveltejs/vite-plugin-svelte": "^7.3.3",
+		"bark-cms": "github:barkhalla/bark-cms#v0.4.8",
+		"marked": "^18.4.2",
+		"svelte": "^5.61.1",
+		"vite": "^8.4.4",
+		"yaml": "^2.9.1"
+	}
+}
