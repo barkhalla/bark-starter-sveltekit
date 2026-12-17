@@ -18,7 +18,7 @@
 		"@sveltejs/adapter-static": "^4.0.1",
 		"@sveltejs/kit": "^3.5.3",
 		"@sveltejs/vite-plugin-svelte": "^7.3.3",
-		"bark-cms": "github:barkhalla/bark-cms#v0.4.9",
+		"bark-cms": "github:barkhalla/bark-cms#v0.5.0",
 		"marked": "^18.4.2",
 		"svelte": "^5.61.1",
 		"vite": "^8.4.4",
